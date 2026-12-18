@@ -32,10 +32,9 @@ project:
   #   - Numerical modelling
   #   - Electrical properties
   #   - Magnetic properties
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: Slides
       url: presentation/geophysics-in-a-changing-climate.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
